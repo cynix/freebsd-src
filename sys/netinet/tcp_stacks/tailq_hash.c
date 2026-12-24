@@ -188,6 +188,8 @@ tqhash_next(struct tailq_hash *hs, struct rack_sendmap *rsm)
 {
 	struct rack_sendmap *e;
 
+	if (rsm == hs->rsm_max)
+		return (NULL);
 	e = TAILQ_NEXT(rsm, next);
 	if (e == NULL) {
 		/* Move to next bucket */
@@ -206,6 +208,8 @@ tqhash_prev(struct tailq_hash *hs, struct rack_sendmap *rsm)
 {
 	struct rack_sendmap *e;
 
+	if (rsm == hs->rsm_min)
+		return (NULL);
 	e = TAILQ_PREV(rsm, rack_head, next);
 	if (e == NULL) {
 		int prev;

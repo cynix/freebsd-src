@@ -2,7 +2,7 @@
 #define __tailq_hash__
 
 /* Must be powers of 2 */
-#define MAX_HASH_ENTRIES 128
+#define MAX_HASH_ENTRIES 256
 #define SEQ_BUCKET_SIZE 262144
 /*
  * The max seq range that can be stored is
