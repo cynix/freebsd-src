@@ -1,0 +1,8 @@
+include GENERIC
+ident GPT
+
+options KDB
+options DDB
+options KDB_TRACE
+options KDB_UNATTENDED
+options ALT_BREAK_TO_DEBUGGER
